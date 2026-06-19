@@ -1,0 +1,67 @@
+.winchrome {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(13, 17, 23, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.winchrome__bar {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  height: 52px;
+}
+
+.winchrome__dots {
+  display: flex;
+  gap: 7px;
+  flex-shrink: 0;
+}
+
+.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.dot--red { background: #ff5f57; }
+.dot--yellow { background: #febc2e; }
+.dot--green { background: #28c840; }
+
+.winchrome__tabs {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.winchrome__tabs::-webkit-scrollbar { display: none; }
+
+.winchrome__tab {
+  background: transparent;
+  border: none;
+  color: var(--text-dim);
+  font-family: var(--mono);
+  font-size: 13px;
+  padding: 7px 11px;
+  border-radius: 6px;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.winchrome__tab:hover {
+  background: var(--bg-elevated);
+  color: var(--text);
+}
+
+@media (max-width: 640px) {
+  .winchrome__bar {
+    gap: 16px;
+  }
+  .winchrome__tab {
+    font-size: 12px;
+    padding: 6px 9px;
+  }
+}

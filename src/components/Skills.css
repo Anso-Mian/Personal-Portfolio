@@ -1,0 +1,67 @@
+.skills__code-block {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px 32px;
+  font-family: var(--mono);
+  font-size: 14.5px;
+  line-height: 1.9;
+}
+
+.skills__brace {
+  color: var(--text-faint);
+  display: block;
+}
+
+.skills__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding-left: 24px;
+  margin: 4px 0;
+}
+
+.skills__key {
+  color: var(--blue);
+}
+.skills__colon {
+  color: var(--text-faint);
+  margin-right: 4px;
+}
+.skills__bracket {
+  color: var(--text-faint);
+}
+
+.skills__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 2px;
+}
+
+.skills__chip {
+  color: var(--orange);
+  background: #f0883e14;
+  border: 1px solid #f0883e2a;
+  border-radius: 5px;
+  padding: 2px 9px;
+  font-size: 13px;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.skills__chip:hover {
+  background: #f0883e26;
+  border-color: #f0883e55;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 640px) {
+  .skills__code-block {
+    padding: 22px 18px;
+    font-size: 13px;
+  }
+  .skills__row {
+    padding-left: 14px;
+  }
+}
